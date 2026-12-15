@@ -1,16 +1,16 @@
 
-<h1 align="center">Hey there! 👋 I'm a BCA Student</h1>
+<h1 align="center">Hey there! 👋 I'm a Final year BCA Student</h1>
 
-<h3 align="center">Aspiring Software Developer | Python | Web Development | Machine Learning</h3>
+<h3 align="center">Aspiring Web Development | Game Development </h3>
 
 <p align="center">
   Passionate about building creative applications, exploring new technologies and turning ideas into reality.
 </p>
 
 - 🎓 Currently pursuing Bachelor of Computer Applications (BCA).
-- 💻 Interested in Software Development and Web Development.
-- 🌱 Currently learning Machine Learning and AI.
+- 💻 Interested in Web Development and Software Development.
 - 🎮 Exploring Game Development using Unity and C#.
+-  🌱 Currently learning Machine Learning and AI.
 - 🚀 Always excited to learn and build something new!
 
 ## 🛠️ Languages and Tools
